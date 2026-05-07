@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Section from '../components/Section.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import GameCard from '../components/GameCard.astro';
+import { getCollection } from 'astro:content';
+import { t, type Locale } from '../i18n';
+
+export interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+
+const tools = (await getCollection('tools')).sort((a, b) => a.data.order - b.data.order);
+const allGames = (await getCollection('games')).sort((a, b) => a.data.order - b.data.order);
+const featuredGames = allGames.filter((g) => g.data.featured);
+const earlierGames = allGames.filter((g) => !g.data.featured);
+---
+
+<Base lang={lang}>
+  <Hero lang={lang} />
+
+  <Section
+    id="opensource"
+    eyebrow="01"
+    title={t(lang, 'section.opensource.title')}
+    subtitle={t(lang, 'section.opensource.subtitle')}
+  >
+    <div class="grid gap-5 sm:grid-cols-2">
+      {tools.map((entry) => (
+        <ProjectCard lang={lang} entry={entry} />
+      ))}
+    </div>
+  </Section>
+
+  <Section
+    id="games"
+    eyebrow="02"
+    title={t(lang, 'section.games.title')}
+    subtitle={t(lang, 'section.games.subtitle')}
+  >
+    <div class="space-y-6">
+      {featuredGames.map((entry) => (
+        <GameCard lang={lang} entry={entry} variant="featured" />
+      ))}
+    </div>
+
+    {earlierGames.length > 0 && (
+      <div class="mt-12">
+        <div class="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-ink-500 dark:text-ink-400">
+          {t(lang, 'section.games.early')}
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {earlierGames.map((entry) => (
+            <GameCard lang={lang} entry={entry} variant="compact" />
+          ))}
+        </div>
+      </div>
+    )}
+  </Section>
+
+  <Section
+    id="about"
+    eyebrow="03"
+    title={t(lang, 'section.about.title')}
+  >
+    <div class="max-w-2xl space-y-4 text-ink-700 dark:text-ink-300">
+      <p>{t(lang, 'section.about.body.p1')}</p>
+      <p>{t(lang, 'section.about.body.p2')}</p>
+      <p class="pt-2 text-sm text-ink-500 dark:text-ink-400">
+        {t(lang, 'section.about.contact')}
+        <a href="https://github.com/lioesquieu" target="_blank" rel="noopener noreferrer" class="link-subtle">github.com/lioesquieu</a>
+      </p>
+    </div>
+  </Section>
+</Base>

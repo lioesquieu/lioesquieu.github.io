@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ocean 2048 cover">
+  <defs>
+    <linearGradient id="ocean-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="60%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="ocean-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ocean-bg)"/>
+
+  <!-- waves -->
+  <path d="M0 480 Q 100 450 200 480 T 400 480 T 600 480 T 800 480 L 800 600 L 0 600 Z" fill="#ffffff" opacity="0.15"/>
+  <path d="M0 520 Q 100 495 200 520 T 400 520 T 600 520 T 800 520 L 800 600 L 0 600 Z" fill="#ffffff" opacity="0.2"/>
+
+  <!-- bubbles -->
+  <circle cx="120" cy="140" r="8" fill="#ffffff" opacity="0.5"/>
+  <circle cx="160" cy="200" r="5" fill="#ffffff" opacity="0.4"/>
+  <circle cx="680" cy="120" r="12" fill="#ffffff" opacity="0.35"/>
+  <circle cx="720" cy="180" r="6" fill="#ffffff" opacity="0.5"/>
+
+  <!-- 2x2 tiles -->
+  <g font-family="ui-sans-serif, system-ui, 'Helvetica Neue', sans-serif" font-weight="800" text-anchor="middle">
+    <g>
+      <rect x="210" y="170" width="160" height="160" rx="20" fill="url(#ocean-tile)"/>
+      <text x="290" y="275" font-size="72" fill="#0ea5e9">512</text>
+    </g>
+    <g>
+      <rect x="430" y="170" width="160" height="160" rx="20" fill="url(#ocean-tile)"/>
+      <text x="510" y="275" font-size="64" fill="#0369a1">1024</text>
+    </g>
+    <g>
+      <rect x="210" y="350" width="380" height="160" rx="20" fill="#ffffff"/>
+      <text x="400" y="465" font-size="96" fill="#0c4a6e">2048</text>
+    </g>
+  </g>
+</svg>

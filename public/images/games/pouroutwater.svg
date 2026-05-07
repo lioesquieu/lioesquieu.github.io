@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Color Realm cover">
+  <defs>
+    <linearGradient id="pow-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="50%" stop-color="#fde4f2"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="pow-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="pow-pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="pow-yellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="pow-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#pow-bg)"/>
+
+  <!-- canvas frame top -->
+  <rect x="110" y="70" width="580" height="180" rx="12" fill="#ffffff" stroke="#111115" stroke-width="3"/>
+  <!-- painted blobs on canvas -->
+  <path d="M150 240 Q200 140 280 180 Q330 210 400 160 Q470 120 540 170 Q620 220 650 240 Z" fill="url(#pow-blue)" opacity="0.85"/>
+  <circle cx="260" cy="160" r="28" fill="url(#pow-pink)"/>
+  <circle cx="420" cy="140" r="22" fill="url(#pow-yellow)"/>
+  <circle cx="560" cy="160" r="24" fill="url(#pow-green)"/>
+
+  <!-- pour stream -->
+  <path d="M400 260 C 405 310 395 340 400 380" stroke="#2563eb" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.85"/>
+
+  <!-- four glasses -->
+  <g transform="translate(150 330)">
+    <path d="M0 0 L120 0 L108 190 L12 190 Z" fill="none" stroke="#111115" stroke-width="4"/>
+    <path d="M4 90 L116 90 L108 190 L12 190 Z" fill="url(#pow-pink)"/>
+  </g>
+  <g transform="translate(310 330)">
+    <path d="M0 0 L120 0 L108 190 L12 190 Z" fill="none" stroke="#111115" stroke-width="4"/>
+    <path d="M3 60 L117 60 L108 190 L12 190 Z" fill="url(#pow-blue)"/>
+  </g>
+  <g transform="translate(470 330)">
+    <path d="M0 0 L120 0 L108 190 L12 190 Z" fill="none" stroke="#111115" stroke-width="4"/>
+    <path d="M5 110 L115 110 L108 190 L12 190 Z" fill="url(#pow-yellow)"/>
+  </g>
+  <g transform="translate(630 330)">
+    <path d="M0 0 L120 0 L108 190 L12 190 Z" fill="none" stroke="#111115" stroke-width="4"/>
+    <path d="M6 130 L114 130 L108 190 L12 190 Z" fill="url(#pow-green)"/>
+  </g>
+</svg>

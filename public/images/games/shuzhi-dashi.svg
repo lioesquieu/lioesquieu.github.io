@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Nonogram Master cover">
+  <defs>
+    <linearGradient id="nono-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#nono-bg)"/>
+
+  <!-- top clues -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#64748b" text-anchor="middle">
+    <text x="300" y="130">2</text>
+    <text x="360" y="130">1 2</text>
+    <text x="420" y="130">3</text>
+    <text x="480" y="130">2 1</text>
+    <text x="540" y="130">1</text>
+    <text x="600" y="130">2 2</text>
+  </g>
+  <!-- left clues -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#64748b" text-anchor="end">
+    <text x="230" y="195">1 2</text>
+    <text x="230" y="255">3</text>
+    <text x="230" y="315">2 1</text>
+    <text x="230" y="375">1 2</text>
+    <text x="230" y="435">3</text>
+    <text x="230" y="495">2 2</text>
+  </g>
+
+  <!-- grid 6x6 -->
+  <g stroke="#0f172a" stroke-width="2" fill="#ffffff">
+    <!-- row 1 -->
+    <rect x="270" y="150" width="60" height="60"/>
+    <rect x="330" y="150" width="60" height="60" fill="#0f172a"/>
+    <rect x="390" y="150" width="60" height="60" fill="#0f172a"/>
+    <rect x="450" y="150" width="60" height="60"/>
+    <rect x="510" y="150" width="60" height="60" fill="#0f172a"/>
+    <rect x="570" y="150" width="60" height="60"/>
+    <!-- row 2 -->
+    <rect x="270" y="210" width="60" height="60" fill="#0f172a"/>
+    <rect x="330" y="210" width="60" height="60" fill="#0f172a"/>
+    <rect x="390" y="210" width="60" height="60" fill="#0f172a"/>
+    <rect x="450" y="210" width="60" height="60"/>
+    <rect x="510" y="210" width="60" height="60"/>
+    <rect x="570" y="210" width="60" height="60" fill="#4f7cff"/>
+    <!-- row 3 -->
+    <rect x="270" y="270" width="60" height="60"/>
+    <rect x="330" y="270" width="60" height="60" fill="#0f172a"/>
+    <rect x="390" y="270" width="60" height="60" fill="#0f172a"/>
+    <rect x="450" y="270" width="60" height="60"/>
+    <rect x="510" y="270" width="60" height="60" fill="#0f172a"/>
+    <rect x="570" y="270" width="60" height="60"/>
+    <!-- row 4 -->
+    <rect x="270" y="330" width="60" height="60" fill="#0f172a"/>
+    <rect x="330" y="330" width="60" height="60"/>
+    <rect x="390" y="330" width="60" height="60" fill="#0f172a"/>
+    <rect x="450" y="330" width="60" height="60" fill="#0f172a"/>
+    <rect x="510" y="330" width="60" height="60"/>
+    <rect x="570" y="330" width="60" height="60" fill="#0f172a"/>
+    <!-- row 5 -->
+    <rect x="270" y="390" width="60" height="60" fill="#0f172a"/>
+    <rect x="330" y="390" width="60" height="60" fill="#0f172a"/>
+    <rect x="390" y="390" width="60" height="60" fill="#0f172a"/>
+    <rect x="450" y="390" width="60" height="60"/>
+    <rect x="510" y="390" width="60" height="60"/>
+    <rect x="570" y="390" width="60" height="60"/>
+    <!-- row 6 -->
+    <rect x="270" y="450" width="60" height="60" fill="#0f172a"/>
+    <rect x="330" y="450" width="60" height="60" fill="#0f172a"/>
+    <rect x="390" y="450" width="60" height="60"/>
+    <rect x="450" y="450" width="60" height="60"/>
+    <rect x="510" y="450" width="60" height="60" fill="#0f172a"/>
+    <rect x="570" y="450" width="60" height="60" fill="#0f172a"/>
+  </g>
+</svg>

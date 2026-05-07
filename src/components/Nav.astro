@@ -1,0 +1,33 @@
+---
+import { t, type Locale, localizedPath } from '../i18n';
+import LangSwitch from './LangSwitch.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+export interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const home = localizedPath(lang, '/');
+---
+
+<header class="sticky top-0 z-40 border-b border-ink-100/80 bg-white/80 backdrop-blur dark:border-ink-900/80 dark:bg-ink-950/70">
+  <div class="container-narrow flex h-14 items-center justify-between gap-6">
+    <a href={home} class="flex items-center gap-2 no-underline" aria-label="lioesquieu home">
+      <span class="grid h-7 w-7 place-items-center rounded-md bg-ink-900 text-[11px] font-semibold tracking-wider text-white dark:bg-white dark:text-ink-900">LS</span>
+      <span class="font-semibold tracking-tight">lioesquieu</span>
+    </a>
+
+    <nav class="hidden items-center gap-6 text-sm text-ink-600 dark:text-ink-300 md:flex">
+      <a href={`${home}#opensource`} class="hover:text-ink-900 dark:hover:text-white no-underline">{t(lang, 'nav.opensource')}</a>
+      <a href={`${home}#games`} class="hover:text-ink-900 dark:hover:text-white no-underline">{t(lang, 'nav.games')}</a>
+      <a href={`${home}#about`} class="hover:text-ink-900 dark:hover:text-white no-underline">{t(lang, 'nav.about')}</a>
+      <a href="https://github.com/lioesquieu" target="_blank" rel="noopener noreferrer" class="hover:text-ink-900 dark:hover:text-white no-underline">{t(lang, 'nav.github')}</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <ThemeToggle lang={lang} />
+      <LangSwitch lang={lang} />
+    </div>
+  </div>
+</header>
