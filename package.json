@@ -8,6 +8,9 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
+    "build:github": "DEPLOY_TARGET=github astro build",
+    "build:cciu": "DEPLOY_TARGET=cciu astro build",
+    "build:cciu:me": "DEPLOY_TARGET=cciu DEPLOY_SITE=https://me.cciu.top astro build",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check"
