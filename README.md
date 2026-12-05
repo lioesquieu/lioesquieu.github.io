@@ -11,6 +11,22 @@ lioesquieu 的个人站点，展示独立开发者的开源工具与游戏作品
 
 ## 本地开发
 
+项目根目录的 `Makefile` 封装了常用命令，裸跑 `make` 会列出全部目标。
+
+```bash
+make install   # 安装依赖
+make dev       # 启动开发服务器 http://localhost:4321
+make build     # 产出静态文件到 dist/（默认 = github 目标）
+make start     # 预览构建产物（需先 make build）
+make lint      # astro check 类型 + 模板检查
+make deploy    # 推送 main 触发 GitHub Pages 部署（需确认）
+make clean     # 清理 dist、.astro
+```
+
+`make dev` 默认监听 **4321**（Astro 默认端口），换端口用 `make dev PORT=4400`。
+
+直接调用 npm scripts 也可以，`package.json` 里的脚本与 Makefile 一一对应：
+
 ```bash
 npm install
 npm run dev      # 启动开发服务器 http://localhost:4321
