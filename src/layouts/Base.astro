@@ -2,19 +2,23 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import { t, htmlLang, type Locale } from '../i18n';
+import { t, htmlLang, localizedPath, type Locale } from '../i18n';
 
 export interface Props {
   lang: Locale;
   title?: string;
   description?: string;
+  /** 不含语言前缀的路径，用于生成 hreflang；默认首页 */
+  path?: string;
 }
 
-const { lang, title, description } = Astro.props;
+const { lang, title, description, path = '/' } = Astro.props;
 
 const siteTitle = title ?? t(lang, 'site.title');
 const siteDescription = description ?? t(lang, 'site.description');
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
+const zhHref = new URL(localizedPath('zh', path), Astro.site).toString();
+const enHref = new URL(localizedPath('en', path), Astro.site).toString();
 ---
 
 <!doctype html>
@@ -26,9 +30,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
     <title>{siteTitle}</title>
     <meta name="description" content={siteDescription} />
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="zh-CN" href={new URL('/', Astro.site).toString()} />
-    <link rel="alternate" hreflang="en" href={new URL('/en/', Astro.site).toString()} />
-    <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site).toString()} />
+    <link rel="alternate" hreflang="zh-CN" href={zhHref} />
+    <link rel="alternate" hreflang="en" href={enHref} />
+    <link rel="alternate" hreflang="x-default" href={zhHref} />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -54,7 +58,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
     </script>
   </head>
   <body class="min-h-screen flex flex-col">
-    <Nav lang={lang} />
+    <Nav lang={lang} path={path} />
     <main class="flex-1">
       <slot />
     </main>

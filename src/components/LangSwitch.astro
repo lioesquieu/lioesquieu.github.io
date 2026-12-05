@@ -3,11 +3,13 @@ import { t, otherLocale, localizedPath, type Locale } from '../i18n';
 
 export interface Props {
   lang: Locale;
+  /** 当前页面对应的路径，切换语言后停在同一个页面；默认首页 */
+  path?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, path = '/' } = Astro.props;
 const other = otherLocale(lang);
-const href = localizedPath(other, '/');
+const href = localizedPath(other, path);
 const label = t(lang, 'lang.switch');
 ---
 

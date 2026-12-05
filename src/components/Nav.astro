@@ -5,9 +5,11 @@ import ThemeToggle from './ThemeToggle.astro';
 
 export interface Props {
   lang: Locale;
+  /** 当前页面对应的无语言前缀路径，供语言切换原地跳转；默认首页 */
+  path?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, path } = Astro.props;
 const home = localizedPath(lang, '/');
 ---
 
@@ -27,7 +29,7 @@ const home = localizedPath(lang, '/');
 
     <div class="flex items-center gap-2">
       <ThemeToggle lang={lang} />
-      <LangSwitch lang={lang} />
+      <LangSwitch lang={lang} path={path} />
     </div>
   </div>
 </header>

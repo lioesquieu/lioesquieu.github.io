@@ -14,6 +14,7 @@
 
   "section.opensource.title": "Open Source",
   "section.opensource.subtitle": "One person, long-lived repos.",
+  "section.opensource.more": "All tools in detail",
   "section.games.title": "Games",
   "section.games.subtitle": "Casual puzzles, with a dash of creation.",
   "section.games.early": "Earlier work",
@@ -21,6 +22,16 @@
   "section.about.body.p1": "lioesquieu is the handle I ship solo projects under. A team of one, with a decade-plus of software and game engineering behind it.",
   "section.about.body.p2": "I believe in elegant solutions — if a design feels ugly, usually something upstream is wrong. Tools and games are really the same question asked twice: how do we make a thing feel lighter to do?",
   "section.about.contact": "Contact:",
+
+  "tools.eyebrow": "Open Source",
+  "tools.title": "Open Source Tools",
+  "tools.subtitle": "Repos I actually use and keep maintaining. Each one opens the full source, its history, and the problem it solves.",
+  "tools.back": "Back home",
+  "tools.label.stack": "Stack",
+  "tools.label.platforms": "Platforms",
+  "tools.label.license": "License",
+  "tools.view_repo": "Open repo",
+  "tools.homepage": "Homepage",
 
   "card.repo": "Repo",
   "card.view": "Details",

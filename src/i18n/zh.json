@@ -14,6 +14,7 @@
 
   "section.opensource.title": "开源工具",
   "section.opensource.subtitle": "一人一仓，长期迭代。",
+  "section.opensource.more": "全部工具与细节",
   "section.games.title": "游戏作品",
   "section.games.subtitle": "休闲、解谜、带一点创作的乐趣。",
   "section.games.early": "早期作品",
@@ -21,6 +22,16 @@
   "section.about.body.p1": "lioesquieu 是我作为独立开发者的化名。团队即个人，十多年软件与游戏工程经验。",
   "section.about.body.p2": "我更信奉「一个优雅的解法」，不喜欢为了交付而交付的复杂实现。工具与游戏，其实都在回答同一个问题——怎样让一件事做得更轻巧一点。",
   "section.about.contact": "联系方式：",
+
+  "tools.eyebrow": "开源工具",
+  "tools.title": "开源工具",
+  "tools.subtitle": "都是我日常在用、长期维护的仓库。每一行点进去，能看到完整代码、提交记录和它解决的问题。",
+  "tools.back": "返回首页",
+  "tools.label.stack": "技术栈",
+  "tools.label.platforms": "平台",
+  "tools.label.license": "许可",
+  "tools.view_repo": "打开仓库",
+  "tools.homepage": "项目主页",
 
   "card.repo": "仓库",
   "card.view": "了解详情",
