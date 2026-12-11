@@ -3,6 +3,7 @@ slug: sayterm
 order: 6
 featured: true
 repo: https://github.com/lioesquieu/SayTerm
+homepage: https://lioesquieu.github.io/SayTerm/
 title:
   zh: SayTerm · 术语点读
   en: SayTerm · Tech term pronunciation reader
